@@ -1,0 +1,70 @@
+[
+  {
+    "paper": "05",
+    "name": "p05__example2_2plant__16t_14400s",
+    "gms": "ihen_ex2.gms",
+    "note": "mip=cplex, threads=16, cap=14400s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 14419.21,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "3 Resource Interrupt",
+      "model_status": "8 Integer Solution",
+      "objective": 13749105.6798,
+      "best_possible": 12396630.049424,
+      "rel_gap": 0.067625,
+      "resource_usage_s": 14400.197,
+      "exec_time_s": 14419.124,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {
+        "excost": 1154519.391,
+        "pipingcost": 176070.131,
+        "pumpingcost": 28523.373
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 13749105.6798
+      }
+    ],
+    "finished_utc": "2026-12-14T14:43:52.930116+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "p05__example3_5plant__16t_14400s",
+    "gms": "ihen_ex3.gms",
+    "note": "mip=cplex, threads=16, cap=14400s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 14471.01,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "3 Resource Interrupt",
+      "model_status": "9 Intermediate Non-Integer",
+      "objective": 1594407.2204,
+      "best_possible": 1062531.219125,
+      "rel_gap": 0.722054,
+      "resource_usage_s": 14410.863,
+      "exec_time_s": 14470.906,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {
+        "excost": 367607.22,
+        "pipingcost": 2.794643e-07,
+        "pumpingcost": 1.0053e-12
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "9 Intermediate Non-Integer",
+        "obj": 1594407.2204
+      }
+    ],
+    "finished_utc": "2026-12-14T14:44:44.739199+00:00"
+  }
+]

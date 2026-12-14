@@ -1,0 +1,10 @@
+Paper 06 — GAMS 36.2.0 Linux Server Summary (2026-12-14 15:59:42)
+================================================================================================
+Case: example1_AS  (total wall: 23.61s)
+  - ihen_ex1_AS.gms: rc=0 (23.52s) | SS=1 Normal Completion | MS=5 Locally Infeasible | obj=863.3884 | inf=4423(max=1462500.0) | extra=truetac1=863388400.0, truetac2=863823600.0, excost=135455.238, pipingcost=129129.612, pumpingcost=858999400.0
+Case: example1_NS  (total wall: 1824.64s)
+  - ihen_ex1_NS.gms: rc=0 (1824.6s) | SS=3 Resource Interrupt | MS=8 Integer Solution | obj=4.1943 | gap=70.1594% | inf=0(max=0.0) | extra=truetac1=4194320.752, truetac2=4194320.752, excost=354465.377, pipingcost=237026.748, pumpingcost=84328.627
+Case: example2_AS  (total wall: 18.11s)
+  - ihen_ex2_AS.gms: rc=0 (18.08s) | SS=1 Normal Completion | MS=5 Locally Infeasible | obj=29.5485 | inf=5717(max=14725000.0) | extra=truetac1=295485200.0, truetac2=295449300.0, excost=90385.011, pipingcost=102109.683, pumpingcost=288201900.0
+Case: example2_NS  (total wall: 500.41s)
+  - ihen_ex2_NS.gms: rc=0 (500.33s) | SS=1 Normal Completion | MS=8 Integer Solution | obj=3.608 | gap=9.1105% | inf=0(max=0.0) | extra=truetac1=3607977.244, truetac2=3607977.244, excost=989575.493, pipingcost=172906.595, pumpingcost=89495.156

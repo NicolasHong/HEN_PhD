@@ -1,0 +1,67 @@
+=== ex1A_bounded (DONE ex1A_bounded elapsed=30s) ===
+  EXECUTION TIME       =       30.150 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 2,669,659.46 (inf_cnt=1, max_inf=0.00e+00, total_feas=19)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        3     NONOPT ( NOPT) | 11 INFEASIBLE (INFES) | SUM       6737.2648 | MAX       4747.3323 | MEAN       612.4786
+  Final ----    248 VARIABLE object.L              =  2405060.008  object function
+  Final fi.L: 1 20.000,    2 65.492,    3 40.000,    4  5.714,    5 90.000
+  Final QH.L: 2 3780.000
+  Final z.L: ( ALL       0.000 )
+  Final zhu.L: 2 1.000
+=== ex1B_conopt (DONE ex1B_conopt elapsed=1s) ===
+  EXECUTION TIME       =        1.400 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 2,717,186.38 (inf_cnt=0, max_inf=0.00e+00, total_feas=9)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        0     NONOPT | 0 INFEASIBLE | 0  UNBOUNDED | 0     ERRORS | 1  PROJECTED
+  Final ----    261 VARIABLE object.L              =  2717186.385  object function
+  Final fi.L: 1 20.000,    2 50.000,    3 40.000,    4  8.000,    5 90.000
+  Final QH.L: 2 3780.000
+  Final z.L: 1 1.000,    2 1.000,    3 1.000,    4 1.000
+  Final zhu.L: 2 1.000
+=== ex1B_orig (DONE ex1B_orig elapsed=3s) ===
+  EXECUTION TIME       =        2.676 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 2,719,293.10 (inf_cnt=0, max_inf=0.00e+00, total_feas=13)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        0     NONOPT | 0 INFEASIBLE | 0  UNBOUNDED | 0     ERRORS | 2  PROJECTED
+  Final ----    260 VARIABLE object.L              =  2719293.099  object function
+  Final fi.L: 1 20.000,    2 50.000,    3 40.000,    4  5.714,    5 90.000
+  Final QH.L: 2 3780.000
+  Final z.L: 1 1.000,    2 1.000,    3 1.000,    4 1.000
+  Final zhu.L: 2 1.000
+=== ex2A_bounded (DONE ex2A_bounded elapsed=6s) ===
+  EXECUTION TIME       =        6.050 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 3,425,939.50 (inf_cnt=0, max_inf=0.00e+00, total_feas=22)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        4     NONOPT ( NOPT) | 17 INFEASIBLE (INFES) | SUM      11007.0762 | MAX       8816.0000 | MEAN       647.4751
+  Final ----    271 VARIABLE object.L              =  3382739.874  object function
+  Final fi.L: 1  34.238,    2  43.861,    3  22.857,    4  60.000,    5  40.000,    6  11.152,    7   4.229,    8  10.000,    9 125.943
+  Final QH.L: 2 5289.600
+  Final z.L: 1 1.000
+  Final zhu.L: 2 1.000
+=== ex2B_orig (DONE ex2B_orig elapsed=2s) ===
+  EXECUTION TIME       =        2.450 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 3,731,536.61 (inf_cnt=0, max_inf=0.00e+00, total_feas=17)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        0     NONOPT | 0 INFEASIBLE | 0  UNBOUNDED | 0     ERRORS | 2  PROJECTED
+  Final ----    304 VARIABLE object.L              =  3731536.611  object function
+  Final fi.L: 1  25.000,    2  32.000,    3  22.857,    4  56.814,    5  40.000,    6   9.259,    7   4.073,    8  10.000,    9 126.640
+  Final QH.L: 2 5318.866
+  Final z.L: 3 1.000,    4 1.000,    5 1.000,    6 1.000,    7 1.000
+  Final zhu.L: 2 1.000
+=== ex3A_ipopt_bounded (DONE ex3A_ipopt_bounded elapsed=640s) ===
+  EXECUTION TIME       =      640.448 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 3,862,452.32 (inf_cnt=0, max_inf=0.00e+00, total_feas=3)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :        3     NONOPT ( NOPT) | 0 INFEASIBLE | 0  UNBOUNDED | 0     ERRORS | 443  PROJECTED
+  Final ----    316 VARIABLE object.L              =  3862452.321  object function
+  Final fi.L: 1   10.000,    2   20.000,    3   20.000,    4   15.000,    5    5.000,    6    9.537,    7   15.000,    8   18.333,    9    4.548,    10  15.699,    11   9.914
+  Final QH.L: 3  1716.423,    5   154.797,    8  1400.000,    13  928.780
+  Final z.L: 1 1.000,    2 1.000
+  Final zhu.L: 3  1.000,    5  1.000,    8  1.000,    13 1.000
+=== ex3B_ipopt_bounded (DONE ex3B_ipopt_bounded elapsed=709s) ===
+  EXECUTION TIME       =      709.306 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  No strictly feasible MODEL STATUS 8 found in grid.
+  Final REPORT SUMMARY: **** REPORT SUMMARY :      557     NONOPT ( NOPT) | 0 INFEASIBLE | 0  UNBOUNDED | 0     ERRORS | 276  PROJECTED
+  Final ----    377 VARIABLE object.L              =  4127122.733  object function
+  Final fi.L: 1   10.000,    2   20.000,    3   20.000,    4   15.000,    5    5.000,    6   11.231,    7   14.757,    8   27.953,    9   16.965,    10  47.772,    11  16.943
+  Final QH.L: 1     0.155,    2     9.943,    3  1358.467,    4    20.023,    5   261.752,    6     3.839,    7   435.049,    8  1879.994,    9     4.828,    10    5.613,    
+  Final z.L: 1  0.070,    2  0.065,    3  0.073,    4  0.107,    5  0.065,    6  0.072,    7  0.131,    8  0.353,    9  0.144,    10 0.213,    11 0.189,    12 0.117,    13 0
+  Final zhu.L: 1  0.064,    2  0.065,    3  0.275,    4  0.066,    5  0.097,    6  0.065,    7  0.123,    8  0.358,    9  0.065,    10 0.065,    11 0.065,    12 0.065,    13 0
+=== ex3B_snopt (DONE ex3B_snopt elapsed=1s) ===
+  EXECUTION TIME       =        1.378 SECONDS      4 MB  36.2.0 r433180e LEX-LEG
+  Best strictly feasible (MAX_INF<1e-4) in grid: 3,947,200.54 (inf_cnt=14, max_inf=0.00e+00, total_feas=1)
+  Final REPORT SUMMARY: **** REPORT SUMMARY :       79     NONOPT ( NOPT) | 58 INFEASIBLE (INFES) | SUM           . | MAX           . | MEAN          .

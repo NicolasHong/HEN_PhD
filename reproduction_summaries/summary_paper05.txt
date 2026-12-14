@@ -1,0 +1,14 @@
+Paper 05 — GAMS 36.2.0 Linux Server Summary (2026-12-14 16:01:15)
+================================================================================================
+Case: example1_case1_tnit1_epoif0  (total wall: 913.69s)
+  - ihen_ex1_case1.gms [mip=cplex (substituted from gurobi)]: rc=0 (913.56s) | SS=1 Normal Completion | MS=8 Integer Solution | obj=1606245.4927 | gap=0.0000% | inf=0(max=0.0) | extra=excost=455000.263, pipingcost=273136.344, pumpingcost=51308.886
+Case: example1_case2_tnit1_epoif1  (total wall: 78.39s)
+  - ihen_ex1_case2.gms [mip=cplex (substituted from gurobi)]: rc=0 (78.34s) | SS=1 Normal Completion | MS=8 Integer Solution | obj=1630922.2316 | gap=0.0000% | inf=0(max=0.0) | extra=excost=420945.237, pipingcost=337173.212, pumpingcost=46003.782
+Case: example1_case3_tnit0_epoif0  (total wall: 66.17s)
+  - ihen_ex1_case3.gms [mip=cplex (substituted from gurobi)]: rc=0 (66.11s) | SS=1 Normal Completion | MS=8 Integer Solution | obj=1623423.2 | gap=3.9859% | inf=0(max=0.0) | extra=excost=452241.82, pipingcost=291663.186, pumpingcost=52718.194
+Case: example1_case4_tnit0_epoif1  (total wall: 20.94s)
+  - ihen_ex1_case4.gms [mip=cplex (substituted from gurobi)]: rc=0 (20.88s) | SS=1 Normal Completion | MS=8 Integer Solution | obj=1694322.5791 | gap=0.0000% | inf=0(max=0.0) | extra=excost=484345.585, pipingcost=337173.212, pumpingcost=46003.782
+Case: example2_2plant  (total wall: 1818.87s)
+  - ihen_ex2.gms [mip=cplex (substituted from gurobi)]: rc=0 (1818.8s) | SS=3 Resource Interrupt | MS=9 Intermediate Non-Integer | obj=12254344.0811 | inf=0(max=0.0) | extra=excost=221478.961, pipingcost=0.0, pumpingcost=0.0
+Case: example3_5plant  (total wall: 1862.87s)
+  - ihen_ex3.gms [mip=cplex (substituted from gurobi)]: rc=0 (1862.79s) | SS=3 Resource Interrupt | MS=9 Intermediate Non-Integer | obj=1594407.2204 | gap=88.4310% | inf=0(max=0.0) | extra=excost=367607.22, pipingcost=2.794643e-07, pumpingcost=1.0053e-12

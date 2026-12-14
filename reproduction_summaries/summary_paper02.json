@@ -1,0 +1,590 @@
+[
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat02",
+    "elapsed_s": 648.08,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat02.gms",
+        "rc": 0,
+        "elapsed_s": 648.08,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 4075080.9685,
+          "best_possible": 4071009.635946,
+          "rel_gap": 0.000999,
+          "resource_usage_s": 647.566,
+          "exec_time_s": 647.999,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:37:45.662445+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat03",
+    "elapsed_s": 521.56,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat03.gms",
+        "rc": 0,
+        "elapsed_s": 521.56,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 3888119.3495,
+          "best_possible": 3884232.654367,
+          "rel_gap": 0.001,
+          "resource_usage_s": 521.145,
+          "exec_time_s": 521.505,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:35:39.144412+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat04",
+    "elapsed_s": 202.16,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat04.gms",
+        "rc": 0,
+        "elapsed_s": 202.15,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 3795129.4919,
+          "best_possible": 3791375.167907,
+          "rel_gap": 0.000989,
+          "resource_usage_s": 201.813,
+          "exec_time_s": 202.1,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:30:19.743851+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat05_best",
+    "elapsed_s": 1801.16,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat05_best.gms",
+        "rc": 0,
+        "elapsed_s": 1801.16,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3743788.8701,
+          "best_possible": 3712996.121225,
+          "rel_gap": 0.008225,
+          "resource_usage_s": 1800.351,
+          "exec_time_s": 1801.113,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:56:58.748424+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat06",
+    "elapsed_s": 1800.84,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat06.gms",
+        "rc": 0,
+        "elapsed_s": 1800.84,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3751902.7305,
+          "best_possible": 3659778.570448,
+          "rel_gap": 0.024554,
+          "resource_usage_s": 1800.229,
+          "exec_time_s": 1800.765,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:00:20.587321+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat07",
+    "elapsed_s": 1801.01,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat07.gms",
+        "rc": 0,
+        "elapsed_s": 1801.01,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3725193.9278,
+          "best_possible": 3645389.753522,
+          "rel_gap": 0.021423,
+          "resource_usage_s": 1800.257,
+          "exec_time_s": 1800.968,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:05:40.151848+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example1_8op__ex1_8op_emat08",
+    "elapsed_s": 1801.81,
+    "steps": [
+      {
+        "gms": "ex1_8op_emat08.gms",
+        "rc": 0,
+        "elapsed_s": 1801.8,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3708497.8937,
+          "best_possible": 3669291.332644,
+          "rel_gap": 0.010572,
+          "resource_usage_s": 1800.75,
+          "exec_time_s": 1801.761,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:07:47.469450+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat01",
+    "elapsed_s": 1802.36,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat01.gms",
+        "rc": 0,
+        "elapsed_s": 1802.36,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3709469.0967,
+          "best_possible": 3331325.780652,
+          "rel_gap": 0.10194,
+          "resource_usage_s": 1800.886,
+          "exec_time_s": 1802.304,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:30:22.950654+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat01.5_best",
+    "elapsed_s": 1803.9,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat01.5_best.gms",
+        "rc": 0,
+        "elapsed_s": 1803.89,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3235862.8581,
+          "best_possible": 2799628.198546,
+          "rel_gap": 0.134812,
+          "resource_usage_s": 1800.959,
+          "exec_time_s": 1803.807,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:27:02.647287+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat02",
+    "elapsed_s": 1802.25,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat02.gms",
+        "rc": 0,
+        "elapsed_s": 1802.24,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 2985303.0321,
+          "best_possible": 2596074.240095,
+          "rel_gap": 0.130382,
+          "resource_usage_s": 1800.8,
+          "exec_time_s": 1802.162,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:35:42.400103+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat04",
+    "elapsed_s": 1802.15,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat04.gms",
+        "rc": 0,
+        "elapsed_s": 1802.15,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 2866083.9429,
+          "best_possible": 2601220.484485,
+          "rel_gap": 0.092413,
+          "resource_usage_s": 1800.819,
+          "exec_time_s": 1802.088,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:37:49.621721+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat06",
+    "elapsed_s": 1802.39,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat06.gms",
+        "rc": 0,
+        "elapsed_s": 1802.38,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3148115.2162,
+          "best_possible": 2948390.203143,
+          "rel_gap": 0.063443,
+          "resource_usage_s": 1800.778,
+          "exec_time_s": 1802.307,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:57:05.034148+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat07",
+    "elapsed_s": 1802.25,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat07.gms",
+        "rc": 0,
+        "elapsed_s": 1802.24,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3406947.272,
+          "best_possible": 3148225.15798,
+          "rel_gap": 0.07594,
+          "resource_usage_s": 1800.763,
+          "exec_time_s": 1802.169,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T09:00:25.197647+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat08",
+    "elapsed_s": 1802.21,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat08.gms",
+        "rc": 0,
+        "elapsed_s": 1802.21,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3593528.7047,
+          "best_possible": 3365131.530269,
+          "rel_gap": 0.063558,
+          "resource_usage_s": 1800.725,
+          "exec_time_s": 1802.123,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T09:05:44.613723+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example2_15op__ex2_15op_emat10",
+    "elapsed_s": 1802.78,
+    "steps": [
+      {
+        "gms": "ex2_15op_emat10.gms",
+        "rc": 0,
+        "elapsed_s": 1802.78,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 3971440.936,
+          "best_possible": 3837245.076582,
+          "rel_gap": 0.03379,
+          "resource_usage_s": 1801.46,
+          "exec_time_s": 1802.709,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T09:07:52.401862+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat05",
+    "elapsed_s": 20.58,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat05.gms",
+        "rc": 0,
+        "elapsed_s": 20.58,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 2318133.5991,
+          "best_possible": 2315825.771086,
+          "rel_gap": 0.000996,
+          "resource_usage_s": 20.36,
+          "exec_time_s": 20.502,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:57:25.618929+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat06",
+    "elapsed_s": 25.24,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat06.gms",
+        "rc": 0,
+        "elapsed_s": 25.24,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 2296676.0225,
+          "best_possible": 2295030.78705,
+          "rel_gap": 0.000716,
+          "resource_usage_s": 25.058,
+          "exec_time_s": 25.169,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:57:50.863999+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat07",
+    "elapsed_s": 32.62,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat07.gms",
+        "rc": 0,
+        "elapsed_s": 32.61,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 2281742.566,
+          "best_possible": 2279469.111638,
+          "rel_gap": 0.000996,
+          "resource_usage_s": 32.463,
+          "exec_time_s": 32.575,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:58:23.481436+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat08_best",
+    "elapsed_s": 15.27,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat08_best.gms",
+        "rc": 0,
+        "elapsed_s": 15.26,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 2274354.5962,
+          "best_possible": 2272089.946487,
+          "rel_gap": 0.000996,
+          "resource_usage_s": 15.108,
+          "exec_time_s": 15.217,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:58:38.747871+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat09",
+    "elapsed_s": 1438.39,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat09.gms",
+        "rc": 0,
+        "elapsed_s": 1438.38,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 2304502.499,
+          "best_possible": 2302198.076024,
+          "rel_gap": 0.001,
+          "resource_usage_s": 1437.998,
+          "exec_time_s": 1438.33,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T09:22:37.135002+00:00"
+  },
+  {
+    "paper": "02",
+    "name": "example3_5op_pvc__ex3_5op_pvc_emat10",
+    "elapsed_s": 1803.1,
+    "steps": [
+      {
+        "gms": "ex3_5op_pvc_emat10.gms",
+        "rc": 0,
+        "elapsed_s": 1803.1,
+        "timed_out": false,
+        "note": "threads=4,cap=1800s",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 2330865.9787,
+          "best_possible": 2298734.757252,
+          "rel_gap": 0.013785,
+          "resource_usage_s": 1801.337,
+          "exec_time_s": 1803.064,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T09:30:28.298059+00:00"
+  }
+]

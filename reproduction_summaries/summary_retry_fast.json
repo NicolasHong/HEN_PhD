@@ -1,0 +1,822 @@
+[
+  {
+    "paper": "03",
+    "name": "p03__ex4_conopt",
+    "gms": "ex4_yg1990_ex3_emat05.gms",
+    "note": "nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 9.95,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "5 Evaluation Interrupt",
+      "model_status": "8 Integer Solution",
+      "objective": 577377.2351,
+      "best_possible": 58160826.25395,
+      "rel_gap": 0.0,
+      "resource_usage_s": 9.823,
+      "exec_time_s": 9.876,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 577377.2351
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:43.844119+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "p03__ex4_snopt",
+    "gms": "ex4_yg1990_ex3_emat05.gms",
+    "note": "nlp=snopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 3.32,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "8 Integer Solution",
+      "objective": 580057.4883,
+      "best_possible": 36207970.360852,
+      "rel_gap": 0.0,
+      "resource_usage_s": 3.219,
+      "exec_time_s": 3.272,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 580057.4883
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:37.218501+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt0.5__step1_conopt",
+    "gms": "ex4_case1_dt0.5.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.07,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2600499.8143,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.052,
+      "exec_time_s": 1.025,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2180410.9139
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2600499.8143
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:35.110084+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt1.0__step1_conopt",
+    "gms": "ex4_case1_dt1.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.12,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2485107.4731,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.094,
+      "exec_time_s": 1.036,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2414056.8573
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2485107.4731
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:35.547926+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt1.3__step1_conopt",
+    "gms": "ex4_case1_dt1.3.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.47,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2377743.6778,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.025,
+      "exec_time_s": 0.43,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2212374.6362
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2377743.6778
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:35.046821+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt1.4__step1_conopt",
+    "gms": "ex4_case1_dt1.4.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.52,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2306573.0677,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.032,
+      "exec_time_s": 0.483,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2215195.438
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2306573.0677
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:35.374776+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt1.5__step1_conopt",
+    "gms": "ex4_case1_dt1.5.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.07,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2344983.6474,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.076,
+      "exec_time_s": 0.99,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2219346.137
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2344983.6474
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:36.124462+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt10.0__step1_conopt",
+    "gms": "ex4_case1_dt10.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.67,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 3124958.4998,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.054,
+      "exec_time_s": 0.629,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 3087477.7749
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 3124958.4998
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:35.786081+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt2.0__step1_conopt",
+    "gms": "ex4_case1_dt2.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.27,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2391001.4686,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.088,
+      "exec_time_s": 1.207,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2239290.7089
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2391001.4686
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:36.655534+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt4.0__step1_conopt",
+    "gms": "ex4_case1_dt4.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.02,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2468877.071,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.069,
+      "exec_time_s": 0.946,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2339287.3171
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2468877.071
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:36.579128+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt6.0__step1_conopt",
+    "gms": "ex4_case1_dt6.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.12,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2526742.9119,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.059,
+      "exec_time_s": 1.078,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2442276.9899
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2526742.9119
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:36.916109+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__ex4__ex4_case1_dt8.0__step1_conopt",
+    "gms": "ex4_case1_dt8.0.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1.07,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2628357.9632,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.074,
+      "exec_time_s": 1.021,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2532230.8563
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2628357.9632
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:37.202869+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__main__ex3_dt10__step1_conopt",
+    "gms": "ex3_dt10.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 3,
+    "timed_out": false,
+    "elapsed_s": 0.12,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 0.0,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.007,
+      "exec_time_s": 0.04,
+      "infeasible_cnt": 7,
+      "max_infeas": 1666.6667,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 0.0
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:34.020049+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__main__ex4_case1_dt1.4_best__step1_conopt",
+    "gms": "ex4_case1_dt1.4_best.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.52,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2306573.0677,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.031,
+      "exec_time_s": 0.493,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2215195.438
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2306573.0677
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:34.421390+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__main__ex4_case1_dt10__step1_conopt",
+    "gms": "ex4_case1_dt10.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.67,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 3124958.4998,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.053,
+      "exec_time_s": 0.616,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 3087477.7749
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 3124958.4998
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:34.571563+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__strategy__ex3_oc_dt10__step1_conopt",
+    "gms": "ex3_oc_dt10.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 3,
+    "timed_out": false,
+    "elapsed_s": 0.12,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 0.0,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.007,
+      "exec_time_s": 0.039,
+      "infeasible_cnt": 7,
+      "max_infeas": 1666.6667,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 0.0
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:34.027592+00:00"
+  },
+  {
+    "paper": "04",
+    "name": "p04__strategy__ex4_case1_oc_dt10__step1_conopt",
+    "gms": "ex4_case1_oc_dt10.gms",
+    "note": "step1 nlp=conopt",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 0.82,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 2685935.273,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.06,
+      "exec_time_s": 0.741,
+      "infeasible_cnt": 4,
+      "max_infeas": 70.0,
+      "extra": {}
+    },
+    "step_solves": [
+      {
+        "solver": "CONOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 70.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2572500.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 2685935.273
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:34.851801+00:00"
+  },
+  {
+    "paper": "06",
+    "name": "p06__example1_AS__fix_star",
+    "gms": "ihen_ex1_AS.gms",
+    "note": "fix_star, threads=8, cap=1800s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 14.3,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 1095.6792,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.33,
+      "exec_time_s": 14.06,
+      "infeasible_cnt": 4841,
+      "max_infeas": 1462500.0,
+      "extra": {
+        "truetac1": 1095679000.0,
+        "truetac2": 704508500.0,
+        "excost": 229297.715,
+        "pipingcost": 127903.28,
+        "pumpingcost": 700577600.0
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 1095.6792
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:50.991220+00:00"
+  },
+  {
+    "paper": "06",
+    "name": "p06__example1_AS__verbatim_conopt4",
+    "gms": "ihen_ex1_AS.gms",
+    "note": "conopt4, threads=8, cap=1800s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 762.98,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "8 Integer Solution",
+      "objective": 0.0,
+      "best_possible": 1.560989,
+      "rel_gap": 0.0,
+      "resource_usage_s": 744.422,
+      "exec_time_s": 762.776,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {
+        "truetac1": 0.0,
+        "truetac2": 56456580.0,
+        "excost": 461064.239,
+        "pipingcost": 118694.373,
+        "pumpingcost": 54915820.0
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 0.0
+      }
+    ],
+    "finished_utc": "2026-12-14T10:56:19.929397+00:00"
+  },
+  {
+    "paper": "06",
+    "name": "p06__example1_NS__12t_3600s",
+    "gms": "ihen_ex1_NS.gms",
+    "note": "verbatim, threads=12, cap=3600s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 3616.46,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "3 Resource Interrupt",
+      "model_status": "8 Integer Solution",
+      "objective": 1.8146,
+      "best_possible": 1.294271,
+      "rel_gap": 0.041234,
+      "resource_usage_s": 3600.068,
+      "exec_time_s": 3616.283,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {
+        "truetac1": 1814640.871,
+        "truetac2": 1814640.871,
+        "excost": 616547.979,
+        "pipingcost": 88241.615,
+        "pumpingcost": 66351.277
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1.8146
+      }
+    ],
+    "finished_utc": "2026-12-14T11:43:53.078906+00:00"
+  },
+  {
+    "paper": "06",
+    "name": "p06__example2_AS__fix_star",
+    "gms": "ihen_ex2_AS.gms",
+    "note": "fix_star, threads=8, cap=1800s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 15.31,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "5 Locally Infeasible",
+      "objective": 0.4849,
+      "best_possible": null,
+      "rel_gap": null,
+      "resource_usage_s": 0.14,
+      "exec_time_s": 15.131,
+      "infeasible_cnt": 5481,
+      "max_infeas": 14725000.0,
+      "extra": {
+        "truetac1": 4848976.135,
+        "truetac2": 4832089.92,
+        "excost": 60960.489,
+        "pipingcost": 90890.728,
+        "pumpingcost": 2920238.703
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "5 Locally Infeasible",
+        "obj": 0.4849
+      }
+    ],
+    "finished_utc": "2026-12-14T10:43:52.545362+00:00"
+  },
+  {
+    "paper": "06",
+    "name": "p06__example2_AS__verbatim_conopt4",
+    "gms": "ihen_ex2_AS.gms",
+    "note": "conopt4, threads=8, cap=1800s",
+    "rc": 0,
+    "timed_out": false,
+    "elapsed_s": 1650.38,
+    "parsed": {
+      "lst_exists": true,
+      "solver_status": "1 Normal Completion",
+      "model_status": "8 Integer Solution",
+      "objective": 0.3486,
+      "best_possible": 0.319355,
+      "rel_gap": 0.0,
+      "resource_usage_s": 1631.508,
+      "exec_time_s": 1650.208,
+      "infeasible_cnt": 0,
+      "max_infeas": 0.0,
+      "extra": {
+        "truetac1": 3486090.639,
+        "truetac2": 3434901.293,
+        "excost": 1006703.144,
+        "pipingcost": 91469.986,
+        "pumpingcost": 74228.163
+      }
+    },
+    "step_solves": [
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 0.3486
+      }
+    ],
+    "finished_utc": "2026-12-14T11:11:07.633566+00:00"
+  }
+]

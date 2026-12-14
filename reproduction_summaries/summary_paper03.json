@@ -1,0 +1,170 @@
+[
+  {
+    "paper": "03",
+    "name": "ex1_4s1_emat20",
+    "elapsed_s": 9.29,
+    "steps": [
+      {
+        "gms": "ex1_4s1_emat20.gms",
+        "rc": 0,
+        "elapsed_s": 9.29,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 141985.1327,
+          "best_possible": 141542.181151,
+          "rel_gap": 0.0,
+          "resource_usage_s": 9.103,
+          "exec_time_s": 9.225,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:27:51.671492+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "ex2_7sp4_emat20",
+    "elapsed_s": 1637.83,
+    "steps": [
+      {
+        "gms": "ex2_7sp4_emat20.gms",
+        "rc": 0,
+        "elapsed_s": 1637.83,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 468182.6137,
+          "best_possible": 2189325.86781,
+          "rel_gap": 0.0,
+          "resource_usage_s": 1637.397,
+          "exec_time_s": 1637.571,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:55:00.208820+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "ex3_yg1990_ex1_emat02",
+    "elapsed_s": 14.86,
+    "steps": [
+      {
+        "gms": "ex3_yg1990_ex1_emat02.gms",
+        "rc": 0,
+        "elapsed_s": 14.86,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 77763.4438,
+          "best_possible": 95880452.681499,
+          "rel_gap": 0.0,
+          "resource_usage_s": 14.647,
+          "exec_time_s": 14.79,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:27:57.241338+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "ex4_yg1990_ex3_emat05",
+    "elapsed_s": 950.16,
+    "steps": [
+      {
+        "gms": "ex4_yg1990_ex3_emat05.gms",
+        "rc": 0,
+        "elapsed_s": 950.15,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "5 Evaluation Interrupt",
+          "model_status": "9 Intermediate Non-Integer",
+          "objective": 505881.0867,
+          "best_possible": 45345631.238368,
+          "rel_gap": 0.0,
+          "resource_usage_s": 949.91,
+          "exec_time_s": 950.06,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:43:32.542120+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "ex5_hk2013_ex7_emat05",
+    "elapsed_s": 120.63,
+    "steps": [
+      {
+        "gms": "ex5_hk2013_ex7_emat05.gms",
+        "rc": 0,
+        "elapsed_s": 120.62,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "8 Integer Solution",
+          "objective": 1118310.6169,
+          "best_possible": 11323565.429816,
+          "rel_gap": 0.296761,
+          "resource_usage_s": 120.008,
+          "exec_time_s": 120.579,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:29:54.371174+00:00"
+  },
+  {
+    "paper": "03",
+    "name": "ex6_na2015_ex3_emat05_paterson",
+    "elapsed_s": 2.07,
+    "steps": [
+      {
+        "gms": "ex6_na2015_ex3_emat05_paterson.gms",
+        "rc": 0,
+        "elapsed_s": 2.07,
+        "timed_out": false,
+        "note": "",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 1554167.9255,
+          "best_possible": 1554167.92537,
+          "rel_gap": 0.0,
+          "resource_usage_s": 1.918,
+          "exec_time_s": 2.035,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {}
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:27:53.744003+00:00"
+  }
+]

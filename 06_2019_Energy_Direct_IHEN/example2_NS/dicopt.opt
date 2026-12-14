@@ -1,0 +1,7 @@
+infeasder=0
+maxcycles=2147483647
+optcr=0.10
+mipoptfile=1
+nlpoptfile=1
+mipreslim=360000000
+nlpreslim=360000000

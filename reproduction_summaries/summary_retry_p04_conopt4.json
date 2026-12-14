@@ -1,0 +1,362 @@
+[
+  {
+    "name": "ex4__ex4_case1_dt0.5",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt0.5.gms",
+    "rc": 0,
+    "elapsed_s": 24.74,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1034407.6072
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1372047.1025
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt1.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt1.0.gms",
+    "rc": 0,
+    "elapsed_s": 15.36,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1070207.7302
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1328714.8944
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt1.3",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt1.3.gms",
+    "rc": 0,
+    "elapsed_s": 3.47,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1091687.8041
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1317815.0744
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt1.4",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt1.4.gms",
+    "rc": 0,
+    "elapsed_s": 3.68,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1098847.8287
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1317391.0688
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt1.5",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt1.5.gms",
+    "rc": 0,
+    "elapsed_s": 12.1,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1106007.8533
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1319523.5276
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt10.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt10.0.gms",
+    "rc": 0,
+    "elapsed_s": 10.09,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1720531.13
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1813261.4327
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt2.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt2.0.gms",
+    "rc": 0,
+    "elapsed_s": 89.77,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1148787.7091
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1350898.06
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt4.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt4.0.gms",
+    "rc": 0,
+    "elapsed_s": 99.83,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1291723.5645
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1435387.6111
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt6.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt6.0.gms",
+    "rc": 0,
+    "elapsed_s": 44.39,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1434659.4197
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1554577.6588
+      }
+    ]
+  },
+  {
+    "name": "ex4__ex4_case1_dt8.0",
+    "sub": "ex4_case1_dt_sweep",
+    "gms": "ex4_case1_dt8.0.gms",
+    "rc": 0,
+    "elapsed_s": 15.97,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1577595.2749
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1680428.8558
+      }
+    ]
+  },
+  {
+    "name": "main__ex3_dt10",
+    "sub": "main_strategy",
+    "gms": "ex3_dt10.gms",
+    "rc": 0,
+    "elapsed_s": 0.62,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 15.4268
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 4735134.9852
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 5038792.2005
+      }
+    ]
+  },
+  {
+    "name": "main__ex4_case1_dt1.4_best",
+    "sub": "main_strategy",
+    "gms": "ex4_case1_dt1.4_best.gms",
+    "rc": 0,
+    "elapsed_s": 3.72,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1098847.8287
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1317391.0688
+      }
+    ]
+  },
+  {
+    "name": "main__ex4_case1_dt10",
+    "sub": "main_strategy",
+    "gms": "ex4_case1_dt10.gms",
+    "rc": 0,
+    "elapsed_s": 10.74,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1720531.13
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1813261.4327
+      }
+    ]
+  },
+  {
+    "name": "strategy__ex3_oc_dt10",
+    "sub": "strategy_oc_comparison",
+    "gms": "ex3_oc_dt10.gms",
+    "rc": 0,
+    "elapsed_s": 0.72,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 15.4268
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 3866418.7685
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 5038792.2005
+      }
+    ]
+  },
+  {
+    "name": "strategy__ex4_case1_oc_dt10",
+    "sub": "strategy_oc_comparison",
+    "gms": "ex4_case1_oc_dt10.gms",
+    "rc": 0,
+    "elapsed_s": 15.4,
+    "solves": [
+      {
+        "solver": "CONOPT4",
+        "ms": "2 Locally Optimal",
+        "obj": 30.0
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1592436.3429
+      },
+      {
+        "solver": "DICOPT",
+        "ms": "8 Integer Solution",
+        "obj": 1812594.0703
+      }
+    ]
+  }
+]

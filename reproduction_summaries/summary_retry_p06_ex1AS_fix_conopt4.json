@@ -1,0 +1,18 @@
+{
+  "paper": "06",
+  "name": "p06__example1_AS__fix_star_conopt4",
+  "gms": "ihen_ex1_AS.gms",
+  "note": "fix_star (** -> * on cold-stream pipe dP) + option nlp=conopt4, threads=8, cap=1800s",
+  "rc": 0,
+  "exec_time_s": 144.057,
+  "solver_status": "1 Normal Completion",
+  "model_status": "8 Integer Solution",
+  "objective_scaled": 1.797404,
+  "infeasible_cnt": 0,
+  "nonopt_cnt": 0,
+  "truetac1": 1797404.419,
+  "truetac2": 1797404.419,
+  "excost": 660204.564,
+  "pipingcost": 75238.786,
+  "pumpingcost": 64808.835
+}

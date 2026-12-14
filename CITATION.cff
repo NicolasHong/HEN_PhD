@@ -1,0 +1,143 @@
+cff-version: 1.2.0
+title: "Heat-Integrated Water and Heat Exchanger Network Synthesis (GAMS Models)"
+message: "If you use these GAMS models or benchmark data, please cite the relevant publication(s) listed in references."
+type: software
+authors:
+  - family-names: Hong
+    given-names: Xiaodong
+    affiliation: "Zhejiang University"
+    email: "hongxiaodong@zju.edu.cn"
+  - family-names: Liao
+    given-names: Zuwei
+    affiliation: "Zhejiang University"
+repository-code: "https://github.com/NicolasHong/HEN_PhD"
+license: MIT
+keywords:
+  - heat exchanger network synthesis
+  - heat-integrated water allocation network
+  - inter-plant heat integration
+  - transshipment model
+  - MINLP
+  - MILP
+  - GAMS
+references:
+  - type: article
+    title: "Simultaneous optimization of heat-integrated water allocation networks"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "Applied Energy"
+    year: 2016
+    volume: 169
+    start: 395
+    end: 407
+    doi: "10.1016/j.apenergy.2016.01.059"
+  - type: article
+    title: "Targeting of heat integrated water allocation networks by one-step MILP formulation"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "Applied Energy"
+    year: 2017
+    volume: 197
+    start: 254
+    end: 269
+    doi: "10.1016/j.apenergy.2017.04.003"
+  - type: article
+    title: "New transshipment type MINLP model for heat exchanger network synthesis"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "Chemical Engineering Science"
+    year: 2017
+    volume: 173
+    start: 537
+    end: 559
+    doi: "10.1016/j.ces.2017.08.013"
+  - type: article
+    title: "Energy and Water Management for Industrial Large-Scale Water Networks: A Systematic Simultaneous Optimization Approach"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Sun
+        given-names: Jingyuan
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "ACS Sustainable Chemistry & Engineering"
+    year: 2018
+    volume: 6
+    start: 2269
+    end: 2282
+    doi: "10.1021/acssuschemeng.7b03740"
+  - type: article
+    title: "Indirect Heat Integration across Plants: Novel Representation of Intermediate Fluid Circles"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Sun
+        given-names: Jingyuan
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "Industrial & Engineering Chemistry Research"
+    year: 2019
+    volume: 58
+    start: 7233
+    end: 7246
+    doi: "10.1021/acs.iecr.9b00440"
+  - type: article
+    title: "Transshipment type heat exchanger network model for intra- and inter-plant heat integration using process streams"
+    authors:
+      - family-names: Hong
+        given-names: Xiaodong
+      - family-names: Liao
+        given-names: Zuwei
+      - family-names: Sun
+        given-names: Jingyuan
+      - family-names: Jiang
+        given-names: Binbo
+      - family-names: Wang
+        given-names: Jingdai
+      - family-names: Yang
+        given-names: Yongrong
+    journal: "Energy"
+    year: 2019
+    volume: 178
+    start: 853
+    end: 866
+    doi: "10.1016/j.energy.2019.04.112"

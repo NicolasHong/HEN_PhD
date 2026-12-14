@@ -1,0 +1,4 @@
+Targeted Retry (heavy) Summary (2026-12-14 22:44:44)
+================================================================================================
+p05__example2_2plant__16t_14400s [mip=cplex, threads=16, cap=14400s]: rc=0 (14419.21s) | SS=3 Resource Interrupt | MS=8 Integer Solution | obj=13749105.6798 | gap=6.7625% | inf=0(max=0.0) | extra=excost=1154519.391, pipingcost=176070.131, pumpingcost=28523.373
+p05__example3_5plant__16t_14400s [mip=cplex, threads=16, cap=14400s]: rc=0 (14471.01s) | SS=3 Resource Interrupt | MS=9 Intermediate Non-Integer | obj=1594407.2204 | gap=72.2054% | inf=0(max=0.0) | extra=excost=367607.22, pipingcost=2.794643e-07, pumpingcost=1.0053e-12

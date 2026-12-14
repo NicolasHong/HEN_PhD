@@ -1,0 +1,194 @@
+[
+  {
+    "paper": "05",
+    "name": "example1_case1_tnit1_epoif0",
+    "elapsed_s": 913.69,
+    "steps": [
+      {
+        "gms": "ihen_ex1_case1.gms",
+        "rc": 0,
+        "elapsed_s": 913.56,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 1606245.4927,
+          "best_possible": 1512001.090431,
+          "rel_gap": 0.0,
+          "resource_usage_s": 893.294,
+          "exec_time_s": 913.353,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 455000.263,
+            "pipingcost": 273136.344,
+            "pumpingcost": 51308.886
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:43:59.402722+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "example1_case2_tnit1_epoif1",
+    "elapsed_s": 78.39,
+    "steps": [
+      {
+        "gms": "ihen_ex1_case2.gms",
+        "rc": 0,
+        "elapsed_s": 78.34,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 1630922.2316,
+          "best_possible": 1483478.161026,
+          "rel_gap": 0.0,
+          "resource_usage_s": 60.029,
+          "exec_time_s": 78.243,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 420945.237,
+            "pipingcost": 337173.212,
+            "pumpingcost": 46003.782
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:30:04.105946+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "example1_case3_tnit0_epoif0",
+    "elapsed_s": 66.17,
+    "steps": [
+      {
+        "gms": "ihen_ex1_case3.gms",
+        "rc": 0,
+        "elapsed_s": 66.11,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 1623423.2,
+          "best_possible": 1503656.159358,
+          "rel_gap": 0.039859,
+          "resource_usage_s": 44.117,
+          "exec_time_s": 65.97,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 452241.82,
+            "pipingcost": 291663.186,
+            "pumpingcost": 52718.194
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:29:51.881928+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "example1_case4_tnit0_epoif1",
+    "elapsed_s": 20.94,
+    "steps": [
+      {
+        "gms": "ihen_ex1_case4.gms",
+        "rc": 0,
+        "elapsed_s": 20.88,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "1 Normal Completion",
+          "model_status": "8 Integer Solution",
+          "objective": 1694322.5791,
+          "best_possible": 1537010.103006,
+          "rel_gap": 0.0,
+          "resource_usage_s": 8.235,
+          "exec_time_s": 20.786,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 484345.585,
+            "pipingcost": 337173.212,
+            "pumpingcost": 46003.782
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T07:30:12.827556+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "example2_2plant",
+    "elapsed_s": 1818.87,
+    "steps": [
+      {
+        "gms": "ihen_ex2.gms",
+        "rc": 0,
+        "elapsed_s": 1818.8,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "9 Intermediate Non-Integer",
+          "objective": 12254344.0811,
+          "best_possible": null,
+          "rel_gap": null,
+          "resource_usage_s": 1800.07,
+          "exec_time_s": 1818.666,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 221478.961,
+            "pipingcost": 0.0,
+            "pumpingcost": 0.0
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:00:22.980323+00:00"
+  },
+  {
+    "paper": "05",
+    "name": "example3_5plant",
+    "elapsed_s": 1862.87,
+    "steps": [
+      {
+        "gms": "ihen_ex3.gms",
+        "rc": 0,
+        "elapsed_s": 1862.79,
+        "timed_out": false,
+        "note": "mip=cplex (substituted from gurobi)",
+        "parsed": {
+          "lst_exists": true,
+          "solver_status": "3 Resource Interrupt",
+          "model_status": "9 Intermediate Non-Integer",
+          "objective": 1594407.2204,
+          "best_possible": 878294.571621,
+          "rel_gap": 0.88431,
+          "resource_usage_s": 1800.23,
+          "exec_time_s": 1862.683,
+          "infeasible_cnt": 0,
+          "max_infeas": 0.0,
+          "extra": {
+            "excost": 367607.22,
+            "pipingcost": 2.794643e-07,
+            "pumpingcost": 1.0053e-12
+          }
+        }
+      }
+    ],
+    "finished_utc": "2026-12-14T08:01:15.698059+00:00"
+  }
+]

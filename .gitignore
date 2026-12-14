@@ -1,0 +1,42 @@
+# GAMS runtime & backup artifacts
+*.lst
+*.log
+*.lxi
+*.~gm
+*.dmp
+*.scr
+*.g00
+225a/
+225b/
+225c/
+225d/
+
+# Runtime generated GDX / option / temp files (keep input IHENData*.gdx!)
+HENSolution*.gdx
+super_p.gdx
+SUPER_p.gdx
+xxx.gdx
+ex1_step2_init.gdx
+ex2_step2_init.gdx
+ex1_oc_step2_init.gdx
+ex2_oc_step2_init.gdx
+IHENData.txt
+Interface2.txt
+IHENResult.xls
+
+# Dynamically generated option files in 04_2018_ACSSCE_LargeScale_HIWN
+04_2018_ACSSCE_LargeScale_HIWN/**/*.opt
+
+# Office & OS temporary files
+~$*
+~$$*
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local server tooling, run outputs, and copyrighted articles (never commit)
+.local-tools/
+.local-runs/
+*.pdf
